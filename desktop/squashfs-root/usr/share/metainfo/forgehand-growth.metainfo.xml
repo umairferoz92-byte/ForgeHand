@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>forgehand-growth</id>
+  <name>Forgehand Growth</name>
+  <summary>Growth Engine Desktop App</summary>
+  <description>
+    <p>Forgehand Growth Engine - Cross-platform desktop application for managing growth strategies.</p>
+  </description>
+  <project_license>MIT</project_license>
+  <url type="homepage">https://github.com/forgehand/forgehand-growth</url>
+  <launchable type="desktop-id">forgehand-growth.desktop</launchable>
+  <provides>
+    <binary>forgehand-growth</binary>
+  </provides>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://github.com/forgehand/forgehand-growth/raw/main/assets/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="0.1.0" date="2026-11-28">
+      <description>Initial release</description>
+    </release>
+  </releases>
+</component>

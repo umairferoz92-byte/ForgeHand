@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forgehand-growth"
+version = "0.1.0"
+description = "Growth & Social Media Management for Forgehand - manages accounts, campaigns, analytics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+"forgehand-warden",
+"httpx>=0.25.0",
+"pydantic>=2.0",
+"pydantic-settings>=2.0",
+"python-dotenv>=1.0",
+"apscheduler>=3.10",
+"tenacity>=8.0",
+"gitpython>=3.1.41",
+"mcp>=2.2.0",
+"opentelemetry-api>=1.45.2",
+]
+
+[project.optional-dependencies]
+meta = ["facebook-business>=20.0", "instagram-private-api>=1.5"]
+twitter = ["tweepy>=4.14", "twitter-api-v2>=1.0"]
+linkedin = ["linkedin-api>=1.0"]
+analytics = ["google-analytics-data>=0.18", "posthog>=3.0"]
+all = ["facebook-business>=20.0", "instagram-private-api>=1.5", "tweepy>=4.14", "twitter-api-v2>=1.0", "linkedin-api>=1.0", "google-analytics-data>=0.18", "posthog>=3.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["forgehand_growth*"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[project.scripts]
+forgehand-growth = "forgehand_growth.cli:main"

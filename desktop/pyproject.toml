@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forgehand-growth-desktop"
+version = "0.1.0"
+description = "Forgehand Growth Engine Desktop App"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "forgehand-growth @ file:///home/coder/forgehand/forgehand-growth",
+    "PyQt6>=6.12.0",
+    "pyinstaller>=6.10.0",
+]
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-qt>=4.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["forgehand_growth_desktop*"]
+
+[tool.pyinstaller]
+pathex = ["src"]
+hiddenimports = [
+    "forgehand_growth",
+    "forgehand_growth.analytics",
+    "forgehand_growth.campaigns",
+    "forgehand_growth.cli",
+    "forgehand_growth.developer",
+    "forgehand_growth.growth_engine",
+    "forgehand_growth.niche_strategies",
+    "forgehand_growth.security",
+    "forgehand_growth.social_accounts",
+    "forgehand_warden",
+    "forgehand_warden.db",
+]

@@ -1,0 +1,88 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "background": "#181825",
+        "surface": "#1e1e2e",
+        "overlay": "#313244",
+        "primary": "#cdd6f4",
+        "subtext": "#a6adc8",
+        "accent": "#cba6f7",
+        "warning": "#fab387",
+        "error": "#f38ba8",
+        "success": "#a6e3a1",
+        "on-primary": "#181825",
+        "on-accent": "#181825",
+        "on-warning": "#181825",
+        "on-error": "#181825"
+      },
+      "fontFamily": {
+        "display": [
+          "Sans Serif"
+        ],
+        "title": [
+          "Sans Serif"
+        ],
+        "body-lg": [
+          "Sans Serif"
+        ],
+        "body-md": [
+          "Sans Serif"
+        ],
+        "body-sm": [
+          "Sans Serif"
+        ],
+        "label-caps": [
+          "Sans Serif"
+        ]
+      },
+      "fontSize": {
+        "display": [
+          "2rem",
+          {
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "title": [
+          "1.5rem",
+          {
+            "fontWeight": "600"
+          }
+        ],
+        "body-lg": [
+          "1.125rem",
+          {}
+        ],
+        "body-md": [
+          "1rem",
+          {}
+        ],
+        "body-sm": [
+          "0.875rem",
+          {}
+        ],
+        "label-caps": [
+          "0.75rem",
+          {
+            "letterSpacing": "0.08em",
+            "fontWeight": "600"
+          }
+        ]
+      },
+      "borderRadius": {
+        "sm": "4px",
+        "md": "8px",
+        "lg": "16px",
+        "full": "9999px"
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "48px"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/forgehand_growth_desktop/__init__.py
+src/forgehand_growth_desktop/main.py
+src/forgehand_growth_desktop/resources_rc.py
+src/forgehand_growth_desktop.egg-info/PKG-INFO
+src/forgehand_growth_desktop.egg-info/SOURCES.txt
+src/forgehand_growth_desktop.egg-info/dependency_links.txt
+src/forgehand_growth_desktop.egg-info/requires.txt
+src/forgehand_growth_desktop.egg-info/top_level.txt

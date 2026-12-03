@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Forgehand Growth
+GenericName=Growth Engine
+Comment=Forgehand Growth Engine Desktop App
+Exec=forgehand-growth
+Icon=forgehand-growth
+Terminal=false
+Categories=Development;
+StartupNotify=true

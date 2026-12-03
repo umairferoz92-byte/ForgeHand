@@ -1,0 +1,2 @@
+[console_scripts]
+forgehand-growth = forgehand_growth.cli:main
