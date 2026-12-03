@@ -1,0 +1,45 @@
+# PyCache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.dist-info/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# OS Level
+.DS_Store
+Desktop.ini
+
+# Application Data
+forgehand.db
+growth.db
+growth.db-shm
+growth.db-wal
+
+# Build artifacts
+build/
+dist/
+*.tar.gz
+*.whl
+
+# CI/CD Outputs
+.github/workflows/ci.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Binary builds
+*.AppImage
+*.dmg
+*.exe
+*.pkg
