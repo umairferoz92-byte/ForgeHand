@@ -21,12 +21,19 @@ forgehand.db
 growth.db
 growth.db-shm
 growth.db-wal
+test.db
+*.db
+*.db-*
 
 # Build artifacts
 build/
 dist/
 *.tar.gz
 *.whl
+desktop/build/
+desktop/dist/
+desktop/squashfs-root/
+desktop/*.spec
 
 # CI/CD Outputs
 .github/workflows/ci.yml
@@ -43,3 +50,13 @@ dist/
 *.dmg
 *.exe
 *.pkg
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.log
+*.tmp
+*.bak
